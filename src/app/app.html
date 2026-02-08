@@ -1,0 +1,76 @@
+<!-- Navbar -->
+<header class="navbar">
+  <div class="logo">Gametech</div>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<!-- here Section -->
+<section class="here">
+  <div class="here-left">
+    <h1>Level Up Your Setup</h1>
+    <p>Precision-engineered peripherals designed for professional play and total immersion.</p>
+    <a href="#" class="explore-btn">Explore Now</a>
+  </div>
+  <div class="here-shoe">
+    <img src="assets/hardware.png" alt="Hardware" class="here-shoe">
+  </div>
+</section>
+
+<div class="snippets">
+  <div class="snippet-card">
+    <h4>Pro-Grade Latency</h4>
+    <p>Experience ultra-fast response times with our proprietary 0.1ms wireless technology.</p>
+  </div>
+  <div class="snippet-card">
+    <h4>Built for Endurance</h4>
+    <p>All components are stress-tested for 100 million clicks and high-intensity sessions.</p>
+  </div>
+  <div class="snippet-card">
+    <h4>VIP Tech Support</h4>
+    <p>24/7 technical concierge. Remote optimization and priority hardware replacements.</p>
+  </div>
+</div>
+
+<div class="shoe-grid">
+  <div class="shoe-card">
+    <img src="assets/mouse.png" alt="Gaming Mouse" class="img">
+    <h3>Shadow Clicker</h3>
+    <p>Silent mechanical switches and a 30k DPI sensor for pixel-perfect precision.</p>
+    <button class="add-cart-btn" onclick="addToCart('shadowsneak')">Add to Cart</button>
+  </div>
+  <div class="shoe-card">
+    <img src="assets/keyboard.png" alt="Keyboard" class="img">
+    <h3>Core Reactor</h3>
+    <p>Hot-swappable optical switches with customizable per-key RGB lighting.</p>
+    <button class="add-cart-btn" onclick="addToCart('messenger')">Add to Cart</button>
+  </div>
+  <div class="shoe-card">
+    <img src="assets/headphone.png" alt="Headset" class="img">
+    <h3>Sonic Horizon</h3>
+    <p>Spatial audio drivers that deliver 360-degree awareness in any environment.</p>
+    <button class="add-cart-btn" onclick="addToCart('magmanagan')">Add to Cart</button>
+  </div>
+</div>
+
+
+<footer>
+  <p>&copy; HarOld</p>
+</footer>
+
+<script>
+  let cartCount = 0;
+
+  function addToCart(shoeName) {
+    cartCount++;
+    document.querySelector('.cart-count').textContent = cartCount;
+    alert(shoeName + " added to cart!");
+  }
+</script>
